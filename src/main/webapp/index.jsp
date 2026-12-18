@@ -810,9 +810,9 @@
             </nav>
             
             <div class="search-bar">
-                <input type="text" placeholder="Search products...">
-                <button type="submit"><i class="fas fa-search"></i></button>
-            </div>
+    <label for="search-products" class="sr-only">Search products</label>
+    <input type="text" id="search-products" name="search" placeholder="Search products...">
+</div>
             
             <div class="header-icons">
                 <a href="#"><i class="far fa-user"></i></a>
@@ -1062,9 +1062,10 @@
             <h2>Stay Updated</h2>
             <p>Subscribe to our newsletter and get 10% off your first order plus exclusive access to sales and new arrivals.</p>
             <form class="newsletter-form">
-                <input type="email" placeholder="Enter your email address" required>
-                <button type="submit">Subscribe</button>
-            </form>
+    <label for="newsletter-email" class="sr-only">Email address</label>
+    <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" required>
+    <button type="submit">Subscribe</button>
+</form>
         </div>
     </section>
 
